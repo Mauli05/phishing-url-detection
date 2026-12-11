@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing URL Guard (demo)",
+  "version": "1.0.0",
+  "description": "Checks each page you open against the local phishing-URL API and warns before you enter credentials.",
+  "permissions": ["webNavigation", "tabs", "storage"],
+  "host_permissions": ["http://localhost:8000/*", "http://127.0.0.1:8000/*"],
+  "background": { "service_worker": "background.js" },
+  "web_accessible_resources": [{ "resources": ["warning.html", "warning.js"], "matches": ["<all_urls>"] }],
+  "action": { "default_title": "Phishing URL Guard" }
+}

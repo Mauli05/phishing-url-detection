@@ -1,0 +1,15 @@
+# Python >= 3.10
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+tldextract>=5.0        # public-suffix-aware domain parsing (bundled snapshot, works offline)
+joblib>=1.3
+matplotlib>=3.7
+streamlit>=1.32
+fastapi>=0.110
+uvicorn>=0.27
+httpx>=0.27
+pytest>=7.4
+jupyter>=1.0
+ipykernel>=6.29

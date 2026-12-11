@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Phishing warning</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #8b1d1d; color: #fff; display: flex; justify-content: center; padding-top: 10vh; }
+    .box { max-width: 680px; background: #a52a2a; padding: 32px; border-radius: 10px; }
+    code { background: rgba(0,0,0,.25); padding: 2px 6px; border-radius: 4px; word-break: break-all; }
+    button { margin-top: 20px; margin-right: 10px; padding: 10px 18px; border: 0; border-radius: 6px; cursor: pointer; }
+    #back { background: #fff; color: #8b1d1d; font-weight: 600; }
+    #go { background: transparent; color: #fdd; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>⚠️ Deceptive site ahead</h1>
+    <p>The page you tried to open looks like a <b>phishing</b> site and may try to steal passwords, OTPs or card details.</p>
+    <p>URL: <code id="url"></code></p>
+    <p>Phishing probability: <b id="prob"></b></p>
+    <p>Reasons: <span id="why"></span></p>
+    <button id="back">Go back to safety</button>
+    <button id="go">I understand the risk, open it anyway</button>
+  </div>
+  <script src="warning.js"></script>
+</body>
+</html>
