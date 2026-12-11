@@ -1,4 +1,4 @@
-# ML Project 3 — Real-Time Phishing & Malicious URL Detection
+# Real-Time Phishing & Malicious URL Detection
 
 Scores any URL in milliseconds and returns **safe / suspicious / phishing** with human-readable reasons — no WHOIS or
 network lookups needed. Two complementary models are **stacked**: a character n-gram logistic regression (learns
@@ -19,7 +19,7 @@ flowchart LR
 ## Project structure
 
 ```
-ml3_phishing_url_detection/
+phishing-url-detection/
 ├── data/sample/
 │   ├── urls.csv                 # 15k labelled URLs (synthetic phishing patterns + real popular domains)
 │   └── trusted_domains.txt      # known-good domains (use Tranco top-10k in production)
@@ -39,7 +39,7 @@ ml3_phishing_url_detection/
 ## Quick start
 
 ```bash
-cd ml3_phishing_url_detection
+cd phishing-url-detection
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
